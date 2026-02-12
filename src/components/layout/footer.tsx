@@ -39,7 +39,7 @@ export function Footer() {
             <h4 className="text-lg font-semibold mb-6 border-b border-gray-700 pb-2 inline-block">Explore</h4>
             <ul className="space-y-3 text-sm text-gray-400">
               {quickLinks.map((link) => (
-                <li key={link.href}>
+                <li key={link.label}>
                   <Link href={link.href} className="hover:text-primary transition-colors">
                     {link.label}
                   </Link>
