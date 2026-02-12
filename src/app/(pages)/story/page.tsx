@@ -9,7 +9,7 @@ export default function StoryPage() {
             <CardTitle className="text-4xl font-headline">Our Story</CardTitle>
           </CardHeader>
           <CardContent>
-            <p className="text-muted-foreground">This page is under construction. Check back soon for the full story of Suryavanshi Heritage.</p>
+            <p className="text-muted-foreground">This page is under construction. Check back soon for the full story of Kavilakam Heritage.</p>
           </CardContent>
         </Card>
       </div>

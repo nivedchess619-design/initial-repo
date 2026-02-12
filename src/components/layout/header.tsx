@@ -42,7 +42,7 @@ export function Header() {
               href="/"
               className="text-white text-2xl font-bold tracking-widest uppercase border-2 border-primary/50 px-3 py-1 hover:border-primary transition-colors"
             >
-              Suryavanshi
+              Kavilakam
             </Link>
           </div>
 
@@ -81,7 +81,7 @@ export function Header() {
                 <div className="flex flex-col h-full p-6">
                     <div className="flex justify-between items-center mb-8">
                         <Link href="/" className="text-xl font-bold tracking-widest uppercase text-primary" onClick={() => setIsMobileMenuOpen(false)}>
-                            Suryavanshi
+                            Kavilakam
                         </Link>
                         <button onClick={() => setIsMobileMenuOpen(false)}>
                             <span className="material-icons text-white">close</span>

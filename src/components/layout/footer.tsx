@@ -18,7 +18,7 @@ export function Footer() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-16">
           <div className="space-y-6">
-            <h3 className="text-2xl font-bold text-primary tracking-widest uppercase">Suryavanshi</h3>
+            <h3 className="text-2xl font-bold text-primary tracking-widest uppercase">Kavilakam</h3>
             <p className="text-gray-400 text-sm leading-relaxed">
               A heritage homestay dedicated to preserving the culture and warmth of our city. Experience hospitality as it was meant to be.
             </p>
@@ -29,7 +29,7 @@ export function Footer() {
               <a href="#" className="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center hover:bg-primary hover:text-background-dark transition-colors">
                 <span className="material-icons text-sm">camera_alt</span>
               </a>
-              <a href="mailto:stay@suryavanshi.com" className="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center hover:bg-primary hover:text-background-dark transition-colors">
+              <a href="mailto:stay@kavilakam.com" className="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center hover:bg-primary hover:text-background-dark transition-colors">
                 <span className="material-icons text-sm">alternate_email</span>
               </a>
             </div>
@@ -61,7 +61,7 @@ export function Footer() {
               </li>
               <li className="flex items-center">
                 <span className="material-icons text-primary mr-3 text-lg">email</span>
-                <span>stay@suryavanshi.com</span>
+                <span>stay@kavilakam.com</span>
               </li>
             </ul>
           </div>
@@ -88,7 +88,7 @@ export function Footer() {
         </div>
         
         <div className="border-t border-gray-800 pt-8 flex flex-col md:flex-row justify-between items-center text-xs text-gray-500">
-          <p>© {new Date().getFullYear()} Suryavanshi Heritage Homestay. All rights reserved.</p>
+          <p>© {new Date().getFullYear()} Kavilakam Heritage Homestay. All rights reserved.</p>
           <div className="flex space-x-6 mt-4 md:mt-0">
             <Link href="#" className="hover:text-primary">Privacy Policy</Link>
             <Link href="#" className="hover:text-primary">Terms of Service</Link>
